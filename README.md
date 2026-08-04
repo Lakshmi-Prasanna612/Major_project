@@ -135,7 +135,7 @@ The project includes EEPROM-based storage for user-defined temperature setpoints
 - ADC
 - EEPROM
 - RTC
-- ESP8266
+- ESP-01
 - ThingSpeak IoT Platform
 
 ---
@@ -202,4 +202,4 @@ Project/
 
 ### Skills
 
-Embedded C • ARM7 • LPC2148 • UART • I2C • ADC • EEPROM • RTC • ESP8266 • IoT • ThingSpeak
+Embedded C • ARM7 • LPC2148 • UART • I2C • ADC • EEPROM • RTC • ESP-01 • IoT • ThingSpeak
