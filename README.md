@@ -56,7 +56,8 @@ An **IoT-based environmental monitoring system** built around the **NXP LPC2148*
 ---
 
 ## 🏗️ System Architecture
----![Uploading image.png…]()
+---
+![image alt](https://github.com/Lakshmi-Prasanna612/Major_project/blob/c1fabe4eb33044aef51ff06e9552bb15920987f7/WhatsApp%20Image%202026-08-05%20at%209.39.00%20PM.jpeg)
 
 
 
