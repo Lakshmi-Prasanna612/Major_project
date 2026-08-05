@@ -98,20 +98,20 @@ An **IoT-based environmental monitoring system** built around the **NXP LPC2148*
 | Peripheral | LPC2148 Pin | Direction | Connected To |
 |------------|-------------|-----------|--------------|
 | **ADC** | P0.28 (AD0.1) | Input | LM35 Vout |
-| **Digital IN** | P0.X (GPIO) | Input | MQ-2 Digital Out |
+| **Digital IN** | P0.29 (GPIO) | Input | MQ-2 Digital Out |
 | **I2C SDA** | P0.3 (SDA) | Bidirectional | AT24C256 SDA |
 | **I2C SCL** | P0.2 (SCL) | Output | AT24C256 SCL |
 | **UART0 TX** | P0.0 (TXD0) | Output | ESP01 RX |
 | **UART0 RX** | P0.1 (RXD0) | Input | ESP01 TX |
 | **UART1** | P0.8 / P0.9 | Bidirectional | DB-9 / USB-UART |
-| **LCD Data** | P1.16 – P1.23 | Output | LCD D0 – D7 |
-| **LCD RS** | P1.24 | Output | LCD RS |
-| **LCD RW** | P1.25 | Output | LCD RW |
-| **LCD EN** | P1.26 | Output | LCD EN |
-| **Keypad Row** | P1.0 – P1.3 | Output | Keypad R1 – R4 |
-| **Keypad Col** | P1.4 – P1.7 | Input | Keypad C1 – C4 |
-| **Buzzer** | P0.X (GPIO) | Output | Buzzer (+) |
-| **External INT** | P0.16 (EINT0) | Input | Push Switch |
+| **LCD Data** | P0.8 – P0.15 | Output | LCD D0 – D7 |
+| **LCD RS** | P0.18 | Output | LCD RS |
+| **LCD RW** | P0.19 | Output | LCD RW |
+| **LCD EN** | P0.20 | Output | LCD EN |
+| **Keypad Row** | P1.16 – P1.19 | Output | Keypad R1 – R4 |
+| **Keypad Col** | P1.20 – P1.23 | Input | Keypad C1 – C4 |
+| **Buzzer** | P0.31 (GPIO) | Output | Buzzer (+) |
+| **External INT** | P1.16 (EINT0) | Input | Push Switch |
 
 ![image alt](https://github.com/Lakshmi-Prasanna612/Major_project/blob/99c65f8d593339ab1f36cc98f1817df81455ddc3/WhatsApp%20Image%202026-08-05%20at%208.28.23%20PM.jpeg)
 
