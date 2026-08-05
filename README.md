@@ -1,8 +1,5 @@
 # ☁️ Cloud-Connected Environmental Data Logger with Excel Reporting
 
-<p align="center">
-  <img src="block_diagram.png" alt="System Block Diagram" width="800"/>
-</p>
 
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/Platform-ThingSpeak-9b59b6?style=flat-square&logo=mathworks" alt="ThingSpeak"/></a>
@@ -275,6 +272,12 @@ Switch Pressed (EINT0)
 ```
 
 ---
+## Result
+
+![image alt](https://github.com/Lakshmi-Prasanna612/Major_project/blob/1322a7d1cd9506060b5a9bc1972e83638f86df45/WhatsApp%20Image%202026-08-05%20at%209.37.08%20PM.jpeg)
+![image alt](https://github.com/Lakshmi-Prasanna612/Major_project/blob/1322a7d1cd9506060b5a9bc1972e83638f86df45/WhatsApp%20Image%202026-08-05%20at%209.39.01%20PM.jpeg)
+![image alt](https://github.com/Lakshmi-Prasanna612/Major_project/blob/1322a7d1cd9506060b5a9bc1972e83638f86df45/WhatsApp%20Image%202026-08-05%20at%209.39.01%20PM%20(2).jpeg)
+![image alt](https://github.com/Lakshmi-Prasanna612/Major_project/blob/1322a7d1cd9506060b5a9bc1972e83638f86df45/WhatsApp%20Image%202026-08-05%20at%209.39.01%20PM%20(1).jpeg)
 
 ## 🔮 Future Scope
 
