@@ -33,7 +33,6 @@
 
 An **IoT-based environmental monitoring system** built around the **NXP LPC2148** ARM7 microcontroller. The system continuously measures ambient **temperature** (via LM35) and detects **gas/smoke** presence (via MQ-2), transmits data to the **ThingSpeak IoT cloud** via Wi-Fi (ESP01), and provides local feedback through an LCD and buzzer alerts. All threshold setpoints are persistently stored in external EEPROM (AT24C256) to survive power cycles.
 
-> **Key Highlight:** Data can be exported from ThingSpeak in **Excel format** for reporting, analysis, and documentation.
 
 ---
 
@@ -112,7 +111,6 @@ An **IoT-based environmental monitoring system** built around the **NXP LPC2148*
 
 ![image alt](https://github.com/Lakshmi-Prasanna612/Major_project/blob/99c65f8d593339ab1f36cc98f1817df81455ddc3/WhatsApp%20Image%202026-08-05%20at%208.28.23%20PM.jpeg)
 
-> **Note:** Replace `P0.X` with your specific GPIO assignment based on board availability.
 
 ---
 
@@ -200,23 +198,6 @@ cd Environmental-Data-Logger
    - **Field 1:** Temperature (°C)
    - **Field 2:** Gas Status (0 = Safe, 1 = Leak Detected)
 3. Note down your **Channel ID** and **Write API Key**.
-
-### Update Firmware
-In `esp01.c`, configure your credentials:
-```c
-#define WIFI_SSID       "Your_WiFi_SSID"
-#define WIFI_PASSWORD   "Your_WiFi_Password"
-#define THINGSPEAK_API  "Your_Write_API_Key"
-#define THINGSPEAK_HOST "api.thingspeak.com"
-```
-
-### Data Upload Logic
-```c
-// Upload every 3 minutes OR immediately on threshold breach
-if (minutes_elapsed >= 3 || temp > setpoint || gas_detected) {
-    esp01_send_thingspeak(temperature, gas_status);
-}
-```
 
 ### Excel Export
 1. Navigate to your ThingSpeak channel.
@@ -315,13 +296,9 @@ Switch Pressed (EINT0)
 
 ---
 
-## 📝 License
+## 📝 Author
 
-This project is licensed under the **MIT License**. See [LICENSE](LICENSE) for details.
+-  LAKSHMI PRASANNA ANYALAPU
 
----
-
-<p align="center">
-  <b>Built with ❤️ for IoT & Embedded Systems Learning</b><br/>
   <sub>LPC2148 · ARM7 · ThingSpeak · Embedded C</sub>
 </p>
