@@ -299,6 +299,3 @@ Switch Pressed (EINT0)
 ## 📝 Author
 
 -  LAKSHMI PRASANNA ANYALAPU
-
-  <sub>LPC2148 · ARM7 · ThingSpeak · Embedded C</sub>
-</p>
