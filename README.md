@@ -113,6 +113,8 @@ An **IoT-based environmental monitoring system** built around the **NXP LPC2148*
 | **Buzzer** | P0.X (GPIO) | Output | Buzzer (+) |
 | **External INT** | P0.16 (EINT0) | Input | Push Switch |
 
+![image alt](https://github.com/Lakshmi-Prasanna612/Major_project/blob/99c65f8d593339ab1f36cc98f1817df81455ddc3/WhatsApp%20Image%202026-08-05%20at%208.28.23%20PM.jpeg)
+
 > **Note:** Replace `P0.X` with your specific GPIO assignment based on board availability.
 
 ---
