@@ -57,31 +57,7 @@ An **IoT-based environmental monitoring system** built around the **NXP LPC2148*
 
 ## 🏗️ System Architecture
 
-```
-┌─────────────────┐     ┌─────────────────────────────────────┐     ┌──────────────────┐
-│  INPUT SENSORS  │     │         LPC2148 (ARM7)              │     │ OUTPUT & ALERTS  │
-├─────────────────┤     ├─────────────────────────────────────┤     ├──────────────────┤
-│ LM35 (Analog)   │────▶│ • On-Chip 10-bit ADC                │────▶│ 16×2 LCD Display │
-│ MQ-2 (Digital)  │────▶│ • UART0 → ESP01 Wi-Fi               │────▶│ Buzzer Alert     │
-│ 4×4 Keypad      │────▶│ • I2C → AT24C256 EEPROM             │     └──────────────────┘
-│ Switch (INT)    │────▶│ • External Interrupt (EINT)         │              │
-└─────────────────┘     │ • GPIO → LCD, Buzzer, Keypad        │              │
-                        └─────────────────────────────────────┘              │
-                                    │                                          │
-                                    ▼                                          ▼
-                        ┌─────────────────────┐                   ┌─────────────────────┐
-                        │   ESP01 Wi-Fi       │                   │   AT24C256 EEPROM   │
-                        │   (UART Interface)  │                   │   (I2C Interface)   │
-                        └──────────┬──────────┘                   └─────────────────────┘
-                                   │
-                                   ▼ HTTP GET
-                        ┌─────────────────────┐
-                        │   ThingSpeak Cloud  │
-                        │  • Data Logging      │
-                        │  • Visualization    │
-                        │  • Excel Export     │
-                        └─────────────────────┘
-```
+https://github.com/Lakshmi-Prasanna612/Major_project/blob/77a09eaf92b6350a48c827601f08852b915d531f/WhatsApp%20Image%202026-08-05%20at%209.39.00%20PM.jpeg
 
 ---
 
