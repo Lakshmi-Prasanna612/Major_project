@@ -263,7 +263,6 @@ Switch Pressed (EINT0)
 ## 🔮 Future Scope
 
 - [ ] **Cloud-Based Setpoint Update:** Modify temperature thresholds remotely via ThingSpeak TalkBack or MQTT.
-- [ ] **RTC Integration:** Add DS1307/DS3231 for timestamped data logging.
 - [ ] **OLED Upgrade:** Replace 16×2 LCD with 0.96″ I2C OLED for richer UI.
 - [ ] **Multi-Node Mesh:** Deploy multiple sensor nodes with ESP-NOW or LoRa.
 - [ ] **Mobile App:** Build Android/iOS app for real-time monitoring.
